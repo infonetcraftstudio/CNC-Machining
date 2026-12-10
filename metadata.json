@@ -1,0 +1,6 @@
+{
+  "name": "Acreline Agronomy",
+  "description": "Precision agriculture support, aerial drone surveying, irrigation engineering, and soil diagnostics with an interactive 3D field showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
